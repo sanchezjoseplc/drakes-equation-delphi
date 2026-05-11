@@ -51,3 +51,7 @@ DrakesEquationfpc.exe
 - The Delphi and Free Pascal versions are kept separate because their compiler modes differ.
 - Generated files such as `.exe` and `.o` are excluded from git by `.gitignore`.
 - Console output uses ANSI color escape sequences for bright green text on compatible terminals.
+
+## License
+
+This project is licensed under the MIT License. See the `LICENSE` file for details.
