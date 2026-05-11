@@ -52,6 +52,30 @@ DrakesEquationfpc.exe
 - Generated files such as `.exe` and `.o` are excluded from git by `.gitignore`.
 - Console output uses ANSI color escape sequences for bright green text on compatible terminals.
 
+## Example Output
+
+Sample output from the Free Pascal version:
+
+```text
+=== Drake Equation Simulator (Free Pascal) ===
+
+--- Standard Drake Equation (Optimistic) Estimate ---
+Estimated Earth-like planets: 300 billion
+Estimated detectable civilizations: N = 20000
+Fraction of Earth-like planets with a detectable civilization:
+	0.000000066666666666666668
+	(That's 1 in 15 million planets)
+	Percentage of Earth-like planets with detectable civilizations: 0.000006666666667%
+
+--- Conservative Input Numbers Drake Equation(Realistic) Estimate ---
+Estimated Earth-like planets: 90 billion
+Estimated detectable civilizations: N = 0.0006
+Fraction of Earth-like planets with a detectable civilization:
+	0.0000000000000066666666667
+	(That's 1 in 150 trillion planets)
+	Percentage of Earth-like planets with detectable civilizations: 0.000000000000667%
+```
+
 ## License
 
 This project is licensed under the MIT License. See the `LICENSE` file for details.

@@ -128,7 +128,6 @@ procedure PrintResults(N: Double; EarthLikePlanets: Double; LabelText: string);
 var
   Fraction: Double;
   OneInX: Double;
-  HumanTerm: string;
 begin
   Writeln('--- ', LabelText, ' ---');
   Writeln('Estimated Earth-like planets: ', HumanReadableNumber(EarthLikePlanets));
@@ -145,15 +144,7 @@ begin
     begin
       // Express as "1 in X planets" for intuitive scale
       OneInX := 1 / Fraction;
-      if OneInX >= 1e12 then
-        HumanTerm := ' trillion'
-      else if OneInX >= 1e9 then
-        HumanTerm := ' billion'
-      else if OneInX >= 1e6 then
-        HumanTerm := ' million'
-      else
-        HumanTerm := '';
-      Writeln('  (That''s 1 in ', FormatFloat('0', OneInX), HumanTerm, ' planets)');
+      Writeln('  (That''s 1 in ', HumanReadableNumber(OneInX), ' planets)');
 
       // Show percentage of Earth-like planets with intelligent life
       Writeln('  Percentage of Earth-like planets with detectable civilizations: ',
